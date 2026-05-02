@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="termometer">Termometer</string>
+    <string name="weather">Weather</string>
+    <string name="presipitasi">Presipitasi</string>
+    <string name="cuaca_baik">Cuaca Baik</string>
+    <string name="kelembapan">Kelembapan</string>
+    <string name="colon">:</string>
+    <string name="intensitas_ultraviolet">Intensitas Ultraviolet</string>
+    <string name="tekanan_atmosfer">Tekanan Atmosfer</string>
+    <string name="intensitas_hujan">Intensitas Hujan</string>
+    <string name="ketinggian_air">Ketinggian Air</string>
+    <string name="kecepatan_angin">Kecepatan Angin</string>
+    <string name="temperature_suhu">Temperature (Suhu)</string>
+    <string name="humidity_kelembapan">Humidity (Kelembapan)</string>
+    <string name="water_level_level_air">Water Level (Level Air)</string>
+    <string name="cuaca_sedang">Cuaca Sedang</string>
+    <string name="cuaca_buruk">Cuaca Buruk</string>
+    <string name="informasi">Informasi</string>
+    <string name="about">About</string>
+    <string name="logo_iteba">Logo Iteba</string>
+    <string name="icon_aplikasi">Icon Aplikasi</string>
+    <string name="deosa">Deosa Putra Caniago.</string>
+    <string name="yopy">Yopy Mardiansyah.</string>
+    <string name="maria">Maria Yosefina Meinadia\n(Sekar Kinanti) Aswirawan.</string>
+    <string name="erwin">Erwin Erikson.</string>
+    <string name="copy_right">© 2024</string>
+    <string name="pos_sar_batam">POS SAR BATAM</string>
+    <string name="stasiun_meteorologi">Stasiun Meteorologi\nBadan Pengusahaan Batam</string>
+    <string name="alamat_stasiun_meteorologi">Jalan Hang Nadim, Hang Nadim Airport Complex, Batu Besar, Kecamatan Nongsa, Kota Batam, Kepulauan Riau 29466</string>
+    <string name="telp_0778_761401">Telp. (0778) 761401</string>
+    <string name="alamat_pos_sar_batam">Jalan R.E Martadinata, Tanjung Pinggir, Kecamatan Sekupang, Kota Batam, Kepulauan Riau 29425</string>
+    <string name="telp_0778_325265">Telp. (0778) 325265</string>
+    <string name="logo_bmkg">Logo BMKG</string>
+    <string name="logo_basarnas">Logo Basarnas</string>
+    <string name="telepon_sar">Telepon SAR</string>
+    <string name="telepon_bmkg">Telepon BMKG</string>
+    <string name="nomor_telepon_bmkg">0778761401</string>
+    <string name="nomor_telepon_sar">0778325265</string>
+    <string name="made_by">Aplikasi ini dibuat oleh:</string>
+    <string name="link_deosa"><![CDATA[https://scholar.google.com/citations?hl=id&user=7jPvZ3sAAAAJ]]></string>
+    <string name="link_yopy"><![CDATA[https://scholar.google.com/citations?hl=id&user=NRBq6WAAAAAJ]]></string>
+    <string name="link_maria"><![CDATA[https://scholar.google.com/citations?hl=id&user=JXf_dl0AAAAJ]]></string>
+    <string name="link_erwin">www.linkedin.com/in/erwin-erikson-567535271</string>
+    <string name="logo_linkedin">Logo Linkedin</string>
+    <string name="logo_scholar">Logo Scholar</string>
+    <string name="_1">1.</string>
+    <string name="_2">2.</string>
+    <string name="_3">3.</string>
+    <string name="_4">4.</string>
+    <string name="external_link">External Link</string>
+</resources>
