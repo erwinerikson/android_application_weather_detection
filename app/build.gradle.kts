@@ -16,6 +16,9 @@ android {
         versionName = "1.2"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+
+        buildConfigField("String", "ROOT_URL", "")
+        buildConfigField("String", "API_KEY", "")
     }
 
     buildTypes {
